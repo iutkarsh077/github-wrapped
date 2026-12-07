@@ -27,6 +27,17 @@ export default function Home() {
         Your year in code. Mildly roasted. Fully shareable.
       </p>
       <UsernameForm currentYear={currentYear} />
+      <footer className="absolute inset-x-0 bottom-6 text-center font-mono text-sm text-muted">
+        made with ☕ by{" "}
+        <a
+          href="https://utkarsh-human.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="rounded font-bold text-paper underline decoration-acid decoration-2 underline-offset-4 transition hover:text-acid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-acid"
+        >
+          utkarsh ↗
+        </a>
+      </footer>
     </main>
   );
 }
