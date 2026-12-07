@@ -11,7 +11,7 @@ Build a "GitHub Wrapped" web app, similar to Spotify Wrapped. A visitor types a 
 - Framer Motion for slide transitions and count-up animations
 - `@octokit/graphql` for GitHub data (REST via `@octokit/rest` only where GraphQL falls short)
 - `@vercel/og` (Satori) for share images
-- Upstash Redis (or Vercel KV) for caching computed results
+- MongoDB (official `mongodb` driver) for caching computed results and rate limiting
 - Zod for validating data shapes
 - Vitest for unit tests on the stats functions
 - Package manager: pnpm
@@ -19,8 +19,7 @@ Build a "GitHub Wrapped" web app, similar to Spotify Wrapped. A visitor types a 
 ## 3. Environment Variables
 ```
 GITHUB_TOKEN=          # PAT or GitHub App token, no scopes needed (public data only)
-UPSTASH_REDIS_REST_URL=
-UPSTASH_REDIS_REST_TOKEN=
+MONGODB_URI=           # e.g. MongoDB Atlas connection string
 NEXT_PUBLIC_SITE_URL=
 ```
 Provide `.env.example`. Never commit real keys. The token must only be used server-side.
@@ -100,9 +99,9 @@ The UI must feel modern, playful and made for sharing, not like a corporate dash
 - `not-found` and error states for: user not found, rate limited, no activity
  
 ## 9. Caching and Rate Limits
-- Cache computed result in Redis with key `wrapped:{username}:{year}`, TTL 6 hours (past years: 30 days)
+- Cache computed result in MongoDB with key `wrapped:{username}:{year}`, TTL 6 hours (past years: 30 days), expired via a TTL index
 - Normalize usernames to lowercase for keys
-- Basic per-IP rate limiting on `/api/wrapped` (e.g. Upstash Ratelimit)
+- Basic per-IP rate limiting on `/api/wrapped` (fixed-window counter in MongoDB)
 - If GitHub returns a rate limit error, return a friendly message and a retry-after hint
 - Validate the username against `^[a-zA-Z0-9-]{1,39}$` before any call
  

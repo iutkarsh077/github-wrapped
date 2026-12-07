@@ -10,7 +10,7 @@ cp .env.example .env.local   # add a GITHUB_TOKEN (no scopes needed)
 pnpm dev
 ```
 
-Redis is optional locally: without `UPSTASH_REDIS_*` the app falls back to an in-memory cache.
+MongoDB is optional locally: without `MONGODB_URI` the app falls back to an in-memory cache.
 
 ## Scripts
 
