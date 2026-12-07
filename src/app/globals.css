@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens. Every accent passes WCAG AA (>= 4.5:1) both as text on
+ * ink/ink-2 and with ink text on top of it. Each slide picks one accent.
+ */
+@theme {
+  --color-ink: #0a0a0f;
+  --color-ink-2: #15151f;
+  --color-ink-3: #22222f;
+  --color-paper: #f5f5fa;
+  --color-muted: #a1a1b5;
+
+  --color-acid: #c6ff3d;
+  --color-pink: #ff4fb0;
+  --color-purple: #a98bff;
+  --color-cyan: #3de8ff;
+  --color-orange: #ff9a3d;
+
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --radius-card: 1.75rem;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+/* Subtle film grain overlay. Apply to a relatively positioned container. */
+@utility grain {
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.12;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+/* Frosted glass panel. */
+@utility glass {
+  background: color-mix(in oklab, var(--color-ink-2) 60%, transparent);
+  backdrop-filter: blur(18px);
+  border: 1px solid color-mix(in oklab, var(--color-paper) 10%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
