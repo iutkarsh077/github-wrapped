@@ -1,0 +1,3426 @@
+{
+  "year": 2025,
+  "user": {
+    "name": "Tom Preston-Werner",
+    "login": "mojombo",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/1?s=400&v=4",
+    "bio": "",
+    "createdAt": "2007-10-20T05:24:19Z",
+    "followers": {
+      "totalCount": 25200
+    },
+    "contributionsCollection": {
+      "totalCommitContributions": 0,
+      "totalPullRequestContributions": 0,
+      "totalPullRequestReviewContributions": 0,
+      "totalIssueContributions": 0,
+      "restrictedContributionsCount": 31,
+      "contributionCalendar": {
+        "totalContributions": 31,
+        "weeks": [
+          {
+            "contributionDays": [
+              {
+                "date": "2025-01-01",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-01-02",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-01-03",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-01-04",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-01-05",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-01-06",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-01-07",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-01-08",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-01-09",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-01-10",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-01-11",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-01-12",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-01-13",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-01-14",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-01-15",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-01-16",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-01-17",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-01-18",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-01-19",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-01-20",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-01-21",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-01-22",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-01-23",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-01-24",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-01-25",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-01-26",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-01-27",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-01-28",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-01-29",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-01-30",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-01-31",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-02-01",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-02-02",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-02-03",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-02-04",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-02-05",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-02-06",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-02-07",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-02-08",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-02-09",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-02-10",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-02-11",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-02-12",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-02-13",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-02-14",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-02-15",
+                "contributionCount": 1,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-02-16",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-02-17",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-02-18",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-02-19",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-02-20",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-02-21",
+                "contributionCount": 1,
+                "weekday": 5
+              },
+              {
+                "date": "2025-02-22",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-02-23",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-02-24",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-02-25",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-02-26",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-02-27",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-02-28",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-03-01",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-03-02",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-03-03",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-03-04",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-03-05",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-03-06",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-03-07",
+                "contributionCount": 1,
+                "weekday": 5
+              },
+              {
+                "date": "2025-03-08",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-03-09",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-03-10",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-03-11",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-03-12",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-03-13",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-03-14",
+                "contributionCount": 1,
+                "weekday": 5
+              },
+              {
+                "date": "2025-03-15",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-03-16",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-03-17",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-03-18",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-03-19",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-03-20",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-03-21",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-03-22",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-03-23",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-03-24",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-03-25",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-03-26",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-03-27",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-03-28",
+                "contributionCount": 1,
+                "weekday": 5
+              },
+              {
+                "date": "2025-03-29",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-03-30",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-03-31",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-04-01",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-04-02",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-04-03",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-04-04",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-04-05",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-04-06",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-04-07",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-04-08",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-04-09",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-04-10",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-04-11",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-04-12",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-04-13",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-04-14",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-04-15",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-04-16",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-04-17",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-04-18",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-04-19",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-04-20",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-04-21",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-04-22",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-04-23",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-04-24",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-04-25",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-04-26",
+                "contributionCount": 1,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-04-27",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-04-28",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-04-29",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-04-30",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-05-01",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-05-02",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-05-03",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-05-04",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-05-05",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-05-06",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-05-07",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-05-08",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-05-09",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-05-10",
+                "contributionCount": 1,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-05-11",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-05-12",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-05-13",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-05-14",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-05-15",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-05-16",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-05-17",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-05-18",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-05-19",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-05-20",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-05-21",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-05-22",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-05-23",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-05-24",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-05-25",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-05-26",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-05-27",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-05-28",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-05-29",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-05-30",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-05-31",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-06-01",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-06-02",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-06-03",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-06-04",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-06-05",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-06-06",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-06-07",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-06-08",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-06-09",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-06-10",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-06-11",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-06-12",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-06-13",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-06-14",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-06-15",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-06-16",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-06-17",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-06-18",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-06-19",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-06-20",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-06-21",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-06-22",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-06-23",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-06-24",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-06-25",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-06-26",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-06-27",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-06-28",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-06-29",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-06-30",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-07-01",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-07-02",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-07-03",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-07-04",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-07-05",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-07-06",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-07-07",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-07-08",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-07-09",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-07-10",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-07-11",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-07-12",
+                "contributionCount": 1,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-07-13",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-07-14",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-07-15",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-07-16",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-07-17",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-07-18",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-07-19",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-07-20",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-07-21",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-07-22",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-07-23",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-07-24",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-07-25",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-07-26",
+                "contributionCount": 1,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-07-27",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-07-28",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-07-29",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-07-30",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-07-31",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-08-01",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-08-02",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-08-03",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-08-04",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-08-05",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-08-06",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-08-07",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-08-08",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-08-09",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-08-10",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-08-11",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-08-12",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-08-13",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-08-14",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-08-15",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-08-16",
+                "contributionCount": 1,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-08-17",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-08-18",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-08-19",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-08-20",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-08-21",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-08-22",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-08-23",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-08-24",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-08-25",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-08-26",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-08-27",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-08-28",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-08-29",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-08-30",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-08-31",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-09-01",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-09-02",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-09-03",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-09-04",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-09-05",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-09-06",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-09-07",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-09-08",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-09-09",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-09-10",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-09-11",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-09-12",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-09-13",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-09-14",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-09-15",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-09-16",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-09-17",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-09-18",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-09-19",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-09-20",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-09-21",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-09-22",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-09-23",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-09-24",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-09-25",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-09-26",
+                "contributionCount": 1,
+                "weekday": 5
+              },
+              {
+                "date": "2025-09-27",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-09-28",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-09-29",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-09-30",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-10-01",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-10-02",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-10-03",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-10-04",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-10-05",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-10-06",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-10-07",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-10-08",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-10-09",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-10-10",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-10-11",
+                "contributionCount": 1,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-10-12",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-10-13",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-10-14",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-10-15",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-10-16",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-10-17",
+                "contributionCount": 1,
+                "weekday": 5
+              },
+              {
+                "date": "2025-10-18",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-10-19",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-10-20",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-10-21",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-10-22",
+                "contributionCount": 2,
+                "weekday": 3
+              },
+              {
+                "date": "2025-10-23",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-10-24",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-10-25",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-10-26",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-10-27",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-10-28",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-10-29",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-10-30",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-10-31",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-11-01",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-11-02",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-11-03",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-11-04",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-11-05",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-11-06",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-11-07",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-11-08",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-11-09",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-11-10",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-11-11",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-11-12",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-11-13",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-11-14",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-11-15",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-11-16",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-11-17",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-11-18",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-11-19",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-11-20",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-11-21",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-11-22",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-11-23",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-11-24",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-11-25",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-11-26",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-11-27",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-11-28",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-11-29",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-11-30",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-12-01",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-12-02",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-12-03",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-12-04",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-12-05",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-12-06",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-12-07",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-12-08",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-12-09",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-12-10",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-12-11",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-12-12",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-12-13",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-12-14",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-12-15",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-12-16",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-12-17",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-12-18",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-12-19",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-12-20",
+                "contributionCount": 0,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-12-21",
+                "contributionCount": 0,
+                "weekday": 0
+              },
+              {
+                "date": "2025-12-22",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-12-23",
+                "contributionCount": 0,
+                "weekday": 2
+              },
+              {
+                "date": "2025-12-24",
+                "contributionCount": 0,
+                "weekday": 3
+              },
+              {
+                "date": "2025-12-25",
+                "contributionCount": 0,
+                "weekday": 4
+              },
+              {
+                "date": "2025-12-26",
+                "contributionCount": 0,
+                "weekday": 5
+              },
+              {
+                "date": "2025-12-27",
+                "contributionCount": 3,
+                "weekday": 6
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "date": "2025-12-28",
+                "contributionCount": 12,
+                "weekday": 0
+              },
+              {
+                "date": "2025-12-29",
+                "contributionCount": 0,
+                "weekday": 1
+              },
+              {
+                "date": "2025-12-30",
+                "contributionCount": 1,
+                "weekday": 2
+              },
+              {
+                "date": "2025-12-31",
+                "contributionCount": 0,
+                "weekday": 3
+              }
+            ]
+          }
+        ]
+      },
+      "commitContributionsByRepository": []
+    },
+    "repositories": {
+      "totalCount": 66,
+      "nodes": [
+        {
+          "name": "chronic",
+          "stargazerCount": 3254,
+          "forkCount": 449,
+          "languages": {
+            "edges": [
+              {
+                "size": 217125,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "god",
+          "stargazerCount": 2219,
+          "forkCount": 509,
+          "languages": {
+            "edges": [
+              {
+                "size": 283939,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              },
+              {
+                "size": 9261,
+                "node": {
+                  "name": "C",
+                  "color": "#555555"
+                }
+              },
+              {
+                "size": 6486,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              },
+              {
+                "size": 6329,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              },
+              {
+                "size": 2576,
+                "node": {
+                  "name": "HTML",
+                  "color": "#e34c26"
+                }
+              },
+              {
+                "size": 788,
+                "node": {
+                  "name": "Shell",
+                  "color": "#89e051"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "grit",
+          "stargazerCount": 2045,
+          "forkCount": 510,
+          "languages": {
+            "edges": [
+              {
+                "size": 219981,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "mojombo.github.io",
+          "stargazerCount": 944,
+          "forkCount": 798,
+          "languages": {
+            "edges": [
+              {
+                "size": 14901,
+                "node": {
+                  "name": "HTML",
+                  "color": "#e34c26"
+                }
+              },
+              {
+                "size": 6709,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              },
+              {
+                "size": 3550,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "clippy",
+          "stargazerCount": 937,
+          "forkCount": 166,
+          "languages": {
+            "edges": []
+          }
+        },
+        {
+          "name": "tpw",
+          "stargazerCount": 699,
+          "forkCount": 525,
+          "languages": {
+            "edges": []
+          }
+        },
+        {
+          "name": "proxymachine",
+          "stargazerCount": 590,
+          "forkCount": 86,
+          "languages": {
+            "edges": [
+              {
+                "size": 18332,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "ernie",
+          "stargazerCount": 471,
+          "forkCount": 51,
+          "languages": {
+            "edges": [
+              {
+                "size": 43963,
+                "node": {
+                  "name": "Erlang",
+                  "color": "#B83998"
+                }
+              },
+              {
+                "size": 23990,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "erlectricity",
+          "stargazerCount": 353,
+          "forkCount": 48,
+          "languages": {
+            "edges": [
+              {
+                "size": 44095,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              },
+              {
+                "size": 9341,
+                "node": {
+                  "name": "C",
+                  "color": "#555555"
+                }
+              },
+              {
+                "size": 4302,
+                "node": {
+                  "name": "Erlang",
+                  "color": "#B83998"
+                }
+              },
+              {
+                "size": 1980,
+                "node": {
+                  "name": "Shell",
+                  "color": "#89e051"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "tomdoc",
+          "stargazerCount": 340,
+          "forkCount": 43,
+          "languages": {
+            "edges": []
+          }
+        },
+        {
+          "name": "primer",
+          "stargazerCount": 281,
+          "forkCount": 17,
+          "languages": {
+            "edges": [
+              {
+                "size": 9347,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "mustache.erl",
+          "stargazerCount": 246,
+          "forkCount": 51,
+          "languages": {
+            "edges": [
+              {
+                "size": 20967,
+                "node": {
+                  "name": "Erlang",
+                  "color": "#B83998"
+                }
+              },
+              {
+                "size": 225,
+                "node": {
+                  "name": "Makefile",
+                  "color": "#427819"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "bert",
+          "stargazerCount": 211,
+          "forkCount": 60,
+          "languages": {
+            "edges": [
+              {
+                "size": 31821,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              },
+              {
+                "size": 11777,
+                "node": {
+                  "name": "C",
+                  "color": "#555555"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "github-flavored-markdown",
+          "stargazerCount": 190,
+          "forkCount": 79,
+          "languages": {
+            "edges": []
+          }
+        },
+        {
+          "name": "bertrpc",
+          "stargazerCount": 168,
+          "forkCount": 21,
+          "languages": {
+            "edges": [
+              {
+                "size": 21290,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "sf-vegetarian-restaurants",
+          "stargazerCount": 143,
+          "forkCount": 31,
+          "languages": {
+            "edges": []
+          }
+        },
+        {
+          "name": "rakegem",
+          "stargazerCount": 129,
+          "forkCount": 14,
+          "languages": {
+            "edges": [
+              {
+                "size": 2970,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "egitd",
+          "stargazerCount": 115,
+          "forkCount": 16,
+          "languages": {
+            "edges": [
+              {
+                "size": 57722,
+                "node": {
+                  "name": "Erlang",
+                  "color": "#B83998"
+                }
+              },
+              {
+                "size": 1542,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "bert.erl",
+          "stargazerCount": 101,
+          "forkCount": 41,
+          "languages": {
+            "edges": [
+              {
+                "size": 2243,
+                "node": {
+                  "name": "Erlang",
+                  "color": "#B83998"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "asteroids",
+          "stargazerCount": 94,
+          "forkCount": 14,
+          "languages": {
+            "edges": [
+              {
+                "size": 24107,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              },
+              {
+                "size": 2592,
+                "node": {
+                  "name": "CoffeeScript",
+                  "color": "#244776"
+                }
+              },
+              {
+                "size": 242,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "gollum-demo",
+          "stargazerCount": 77,
+          "forkCount": 184,
+          "languages": {
+            "edges": [
+              {
+                "size": 1552,
+                "node": {
+                  "name": "Perl",
+                  "color": "#0298c3"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "rebar",
+          "stargazerCount": 65,
+          "forkCount": 8,
+          "languages": {
+            "edges": [
+              {
+                "size": 25995,
+                "node": {
+                  "name": "Erlang",
+                  "color": "#B83998"
+                }
+              },
+              {
+                "size": 1316,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "jquery",
+          "stargazerCount": 42,
+          "forkCount": 14,
+          "languages": {
+            "edges": []
+          }
+        },
+        {
+          "name": "yaws",
+          "stargazerCount": 41,
+          "forkCount": 26,
+          "languages": {
+            "edges": [
+              {
+                "size": 806248,
+                "node": {
+                  "name": "Erlang",
+                  "color": "#B83998"
+                }
+              },
+              {
+                "size": 28474,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              },
+              {
+                "size": 25479,
+                "node": {
+                  "name": "Shell",
+                  "color": "#89e051"
+                }
+              },
+              {
+                "size": 19051,
+                "node": {
+                  "name": "Makefile",
+                  "color": "#427819"
+                }
+              },
+              {
+                "size": 16634,
+                "node": {
+                  "name": "HTML",
+                  "color": "#e34c26"
+                }
+              },
+              {
+                "size": 11922,
+                "node": {
+                  "name": "C",
+                  "color": "#555555"
+                }
+              },
+              {
+                "size": 4389,
+                "node": {
+                  "name": "Emacs Lisp",
+                  "color": "#c065db"
+                }
+              },
+              {
+                "size": 3585,
+                "node": {
+                  "name": "Java",
+                  "color": "#b07219"
+                }
+              },
+              {
+                "size": 3265,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              },
+              {
+                "size": 1013,
+                "node": {
+                  "name": "Groff",
+                  "color": null
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "omniship",
+          "stargazerCount": 39,
+          "forkCount": 14,
+          "languages": {
+            "edges": [
+              {
+                "size": 6652,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "glowstick",
+          "stargazerCount": 36,
+          "forkCount": 18,
+          "languages": {
+            "edges": [
+              {
+                "size": 4624,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "mastering-git-basics",
+          "stargazerCount": 35,
+          "forkCount": 19,
+          "languages": {
+            "edges": [
+              {
+                "size": 1828,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "octobeer",
+          "stargazerCount": 28,
+          "forkCount": 6,
+          "languages": {
+            "edges": []
+          }
+        },
+        {
+          "name": "cubesixel",
+          "stargazerCount": 28,
+          "forkCount": 4,
+          "languages": {
+            "edges": []
+          }
+        },
+        {
+          "name": "vanhelsing",
+          "stargazerCount": 24,
+          "forkCount": 4,
+          "languages": {
+            "edges": [
+              {
+                "size": 4593,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              },
+              {
+                "size": 230,
+                "node": {
+                  "name": "C",
+                  "color": "#555555"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "erlang_pipe",
+          "stargazerCount": 20,
+          "forkCount": 2,
+          "languages": {
+            "edges": [
+              {
+                "size": 2726,
+                "node": {
+                  "name": "Erlang",
+                  "color": "#B83998"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "fixture-scenarios",
+          "stargazerCount": 19,
+          "forkCount": 11,
+          "languages": {
+            "edges": [
+              {
+                "size": 10013,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "play",
+          "stargazerCount": 18,
+          "forkCount": 6,
+          "languages": {
+            "edges": []
+          }
+        },
+        {
+          "name": "v8",
+          "stargazerCount": 18,
+          "forkCount": 5,
+          "languages": {
+            "edges": [
+              {
+                "size": 3138129,
+                "node": {
+                  "name": "C++",
+                  "color": "#f34b7d"
+                }
+              },
+              {
+                "size": 2314241,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              },
+              {
+                "size": 76538,
+                "node": {
+                  "name": "C",
+                  "color": "#555555"
+                }
+              },
+              {
+                "size": 62005,
+                "node": {
+                  "name": "Python",
+                  "color": "#3572A5"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "learn-github",
+          "stargazerCount": 18,
+          "forkCount": 5,
+          "languages": {
+            "edges": [
+              {
+                "size": 16304,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              },
+              {
+                "size": 198,
+                "node": {
+                  "name": "Shell",
+                  "color": "#89e051"
+                }
+              },
+              {
+                "size": 148,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "homebrew",
+          "stargazerCount": 14,
+          "forkCount": 1,
+          "languages": {
+            "edges": [
+              {
+                "size": 1392986,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              },
+              {
+                "size": 7810,
+                "node": {
+                  "name": "Python",
+                  "color": "#3572A5"
+                }
+              },
+              {
+                "size": 4262,
+                "node": {
+                  "name": "Shell",
+                  "color": "#89e051"
+                }
+              },
+              {
+                "size": 18,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "pyberry",
+          "stargazerCount": 14,
+          "forkCount": 0,
+          "languages": {
+            "edges": []
+          }
+        },
+        {
+          "name": "eventmachine",
+          "stargazerCount": 13,
+          "forkCount": 4,
+          "languages": {
+            "edges": [
+              {
+                "size": 432207,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              },
+              {
+                "size": 217118,
+                "node": {
+                  "name": "C++",
+                  "color": "#f34b7d"
+                }
+              },
+              {
+                "size": 57314,
+                "node": {
+                  "name": "Java",
+                  "color": "#b07219"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "redcarpet",
+          "stargazerCount": 11,
+          "forkCount": 7,
+          "languages": {
+            "edges": [
+              {
+                "size": 131569,
+                "node": {
+                  "name": "C",
+                  "color": "#555555"
+                }
+              },
+              {
+                "size": 19561,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              },
+              {
+                "size": 7208,
+                "node": {
+                  "name": "Perl",
+                  "color": "#0298c3"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "scoped",
+          "stargazerCount": 11,
+          "forkCount": 5,
+          "languages": {
+            "edges": [
+              {
+                "size": 41975,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "git",
+          "stargazerCount": 11,
+          "forkCount": 5,
+          "languages": {
+            "edges": []
+          }
+        },
+        {
+          "name": "30daysoflaptops.github.io",
+          "stargazerCount": 9,
+          "forkCount": 4,
+          "languages": {
+            "edges": [
+              {
+                "size": 3332,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              },
+              {
+                "size": 1011,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "erlenmeyer",
+          "stargazerCount": 9,
+          "forkCount": 0,
+          "languages": {
+            "edges": [
+              {
+                "size": 668,
+                "node": {
+                  "name": "Scheme",
+                  "color": "#1e4aec"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "git-bzr",
+          "stargazerCount": 8,
+          "forkCount": 2,
+          "languages": {
+            "edges": []
+          }
+        },
+        {
+          "name": "benbalter.github.com",
+          "stargazerCount": 7,
+          "forkCount": 6,
+          "languages": {
+            "edges": [
+              {
+                "size": 3701,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              },
+              {
+                "size": 898,
+                "node": {
+                  "name": "Shell",
+                  "color": "#89e051"
+                }
+              },
+              {
+                "size": 537,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              },
+              {
+                "size": 257,
+                "node": {
+                  "name": "CoffeeScript",
+                  "color": "#244776"
+                }
+              },
+              {
+                "size": 32,
+                "node": {
+                  "name": "Perl",
+                  "color": "#0298c3"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "mojombo.github.com",
+          "stargazerCount": 7,
+          "forkCount": 15,
+          "languages": {
+            "edges": []
+          }
+        },
+        {
+          "name": "bower",
+          "stargazerCount": 7,
+          "forkCount": 3,
+          "languages": {
+            "edges": [
+              {
+                "size": 80072,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              },
+              {
+                "size": 294,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "otp",
+          "stargazerCount": 7,
+          "forkCount": 3,
+          "languages": {
+            "edges": [
+              {
+                "size": 53196674,
+                "node": {
+                  "name": "Erlang",
+                  "color": "#B83998"
+                }
+              },
+              {
+                "size": 9970132,
+                "node": {
+                  "name": "C",
+                  "color": "#555555"
+                }
+              },
+              {
+                "size": 1392254,
+                "node": {
+                  "name": "C++",
+                  "color": "#f34b7d"
+                }
+              },
+              {
+                "size": 493717,
+                "node": {
+                  "name": "Java",
+                  "color": "#b07219"
+                }
+              },
+              {
+                "size": 353744,
+                "node": {
+                  "name": "Emacs Lisp",
+                  "color": "#c065db"
+                }
+              },
+              {
+                "size": 130243,
+                "node": {
+                  "name": "Python",
+                  "color": "#3572A5"
+                }
+              },
+              {
+                "size": 54668,
+                "node": {
+                  "name": "Shell",
+                  "color": "#89e051"
+                }
+              },
+              {
+                "size": 33056,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              },
+              {
+                "size": 13654,
+                "node": {
+                  "name": "Perl",
+                  "color": "#0298c3"
+                }
+              },
+              {
+                "size": 9372,
+                "node": {
+                  "name": "Tcl",
+                  "color": "#e4cc98"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "erlectricity-presentation",
+          "stargazerCount": 6,
+          "forkCount": 4,
+          "languages": {
+            "edges": []
+          }
+        },
+        {
+          "name": "github-gem",
+          "stargazerCount": 6,
+          "forkCount": 0,
+          "languages": {
+            "edges": [
+              {
+                "size": 45342,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "conceptual_algorithms",
+          "stargazerCount": 6,
+          "forkCount": 2,
+          "languages": {
+            "edges": []
+          }
+        },
+        {
+          "name": "jamstack.org",
+          "stargazerCount": 5,
+          "forkCount": 0,
+          "languages": {
+            "edges": [
+              {
+                "size": 152466,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              },
+              {
+                "size": 36141,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              },
+              {
+                "size": 13785,
+                "node": {
+                  "name": "HTML",
+                  "color": "#e34c26"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "sample-rpc-server",
+          "stargazerCount": 5,
+          "forkCount": 2,
+          "languages": {
+            "edges": []
+          }
+        },
+        {
+          "name": "mojombo",
+          "stargazerCount": 4,
+          "forkCount": 1,
+          "languages": {
+            "edges": []
+          }
+        },
+        {
+          "name": "osd-street-center-line",
+          "stargazerCount": 4,
+          "forkCount": 3,
+          "languages": {
+            "edges": [
+              {
+                "size": 1586,
+                "node": {
+                  "name": "R",
+                  "color": "#198CE7"
+                }
+              },
+              {
+                "size": 832,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              },
+              {
+                "size": 366,
+                "node": {
+                  "name": "Python",
+                  "color": "#3572A5"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "endo",
+          "stargazerCount": 4,
+          "forkCount": 2,
+          "languages": {
+            "edges": []
+          }
+        },
+        {
+          "name": "fakegem",
+          "stargazerCount": 4,
+          "forkCount": 1,
+          "languages": {
+            "edges": [
+              {
+                "size": 635,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "JLC-Plugin-for-KiCad",
+          "stargazerCount": 3,
+          "forkCount": 0,
+          "languages": {
+            "edges": [
+              {
+                "size": 20054,
+                "node": {
+                  "name": "Python",
+                  "color": "#3572A5"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "WorldAfterCapital",
+          "stargazerCount": 3,
+          "forkCount": 2,
+          "languages": {
+            "edges": [
+              {
+                "size": 2438,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "linguist",
+          "stargazerCount": 3,
+          "forkCount": 1,
+          "languages": {
+            "edges": [
+              {
+                "size": 156103,
+                "node": {
+                  "name": "Ruby",
+                  "color": "#701516"
+                }
+              },
+              {
+                "size": 1517,
+                "node": {
+                  "name": "Shell",
+                  "color": "#89e051"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "rsese.github.com",
+          "stargazerCount": 3,
+          "forkCount": 2,
+          "languages": {
+            "edges": []
+          }
+        },
+        {
+          "name": "rw-test-mailer",
+          "stargazerCount": 2,
+          "forkCount": 0,
+          "languages": {
+            "edges": [
+              {
+                "size": 118520,
+                "node": {
+                  "name": "TypeScript",
+                  "color": "#3178c6"
+                }
+              },
+              {
+                "size": 5502,
+                "node": {
+                  "name": "CSS",
+                  "color": "#663399"
+                }
+              },
+              {
+                "size": 3182,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              },
+              {
+                "size": 528,
+                "node": {
+                  "name": "MDX",
+                  "color": "#fcb32c"
+                }
+              },
+              {
+                "size": 304,
+                "node": {
+                  "name": "HTML",
+                  "color": "#e34c26"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "docz-website",
+          "stargazerCount": 2,
+          "forkCount": 0,
+          "languages": {
+            "edges": [
+              {
+                "size": 50925,
+                "node": {
+                  "name": "TypeScript",
+                  "color": "#3178c6"
+                }
+              },
+              {
+                "size": 791,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              },
+              {
+                "size": 725,
+                "node": {
+                  "name": "HTML",
+                  "color": "#e34c26"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "toml.tmbundle",
+          "stargazerCount": 2,
+          "forkCount": 3,
+          "languages": {
+            "edges": []
+          }
+        },
+        {
+          "name": "Syntax",
+          "stargazerCount": 1,
+          "forkCount": 0,
+          "languages": {
+            "edges": [
+              {
+                "size": 48398,
+                "node": {
+                  "name": "JavaScript",
+                  "color": "#f1e05a"
+                }
+              },
+              {
+                "size": 16462,
+                "node": {
+                  "name": "Stylus",
+                  "color": "#ff6347"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "name": "toml-test",
+          "stargazerCount": 1,
+          "forkCount": 2,
+          "languages": {
+            "edges": [
+              {
+                "size": 16562,
+                "node": {
+                  "name": "Go",
+                  "color": "#00ADD8"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
