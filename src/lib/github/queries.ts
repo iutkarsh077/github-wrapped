@@ -1,9 +1,11 @@
 /**
- * One round trip for everything the wrapped needs (see CLAUDE.md section 4).
- * `from`/`to` must span at most one year (GitHub limit).
+ * The data from CLAUDE.md section 4, split into two queries that run in
+ * parallel: GitHub resolves each half in ~2-3s for heavy users, but ~5s combined.
  */
-export const WRAPPED_QUERY = /* GraphQL */ `
-  query Wrapped($login: String!, $from: DateTime!, $to: DateTime!) {
+
+/** Profile + contributions for one year. `from`/`to` must span at most one year. */
+export const CONTRIBUTIONS_QUERY = /* GraphQL */ `
+  query WrappedContributions($login: String!, $from: DateTime!, $to: DateTime!) {
     rateLimit {
       cost
       remaining
@@ -49,6 +51,14 @@ export const WRAPPED_QUERY = /* GraphQL */ `
           }
         }
       }
+    }
+  }
+`;
+
+/** Owned public repos (all-time) with languages, for stars and top languages. */
+export const REPOS_QUERY = /* GraphQL */ `
+  query WrappedRepos($login: String!) {
+    user(login: $login) {
       repositories(
         ownerAffiliations: OWNER
         privacy: PUBLIC

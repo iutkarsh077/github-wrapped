@@ -64,16 +64,23 @@ export const rawUserSchema = z.object({
   }),
 });
 
-export const rawResponseSchema = z.object({
-  user: rawUserSchema.nullable(),
-  rateLimit: z
-    .object({ cost: z.number(), remaining: z.number(), resetAt: z.string() })
-    .nullable()
-    .optional(),
+const rateLimitSchema = z
+  .object({ cost: z.number(), remaining: z.number(), resetAt: z.string() })
+  .nullable()
+  .optional();
+
+/** Response of CONTRIBUTIONS_QUERY. */
+export const contributionsResponseSchema = z.object({
+  user: rawUserSchema.omit({ repositories: true }).nullable(),
+  rateLimit: rateLimitSchema,
+});
+
+/** Response of REPOS_QUERY. */
+export const reposResponseSchema = z.object({
+  user: rawUserSchema.pick({ repositories: true }).nullable(),
 });
 
 export type ContributionDay = z.infer<typeof contributionDaySchema>;
 export type RawRepoContribution = z.infer<typeof rawRepoContributionSchema>;
 export type RawOwnedRepo = z.infer<typeof rawOwnedRepoSchema>;
 export type RawUser = z.infer<typeof rawUserSchema>;
-export type RawResponse = z.infer<typeof rawResponseSchema>;
