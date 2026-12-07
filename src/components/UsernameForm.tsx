@@ -12,7 +12,8 @@ export function UsernameForm({ currentYear }: { currentYear: number }) {
   const [error, setError] = useState<string | null>(null);
   const [pending, setPending] = useState(false);
 
-  const years = Array.from({ length: currentYear - 2008 + 1 }, (_, i) => currentYear - i);
+  // Only the current and previous year: older years are still reachable via ?year=.
+  const years = [currentYear, currentYear - 1];
 
   function onSubmit(e: FormEvent) {
     e.preventDefault();
