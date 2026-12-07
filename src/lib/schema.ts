@@ -31,6 +31,7 @@ export const rawRepoContributionSchema = z.object({
 
 export const rawOwnedRepoSchema = z.object({
   name: z.string(),
+  isFork: z.boolean(),
   stargazerCount: z.number().int(),
   forkCount: z.number().int(),
   languages: z.object({

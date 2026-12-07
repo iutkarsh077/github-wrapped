@@ -51,7 +51,15 @@ describe("toGitHubError", () => {
   const gqlError = (type: string, headers = {}) =>
     new GraphqlResponseError({ method: "POST", url: "/graphql" }, headers, {
       data: {},
-      errors: [{ type, message: type, locations: [{ line: 1, column: 1 }], path: ["user"], extensions: {} }],
+      errors: [
+        {
+          type,
+          message: type,
+          locations: [{ line: 1, column: 1 }],
+          path: ["user"],
+          extensions: {},
+        },
+      ],
     });
 
   it("maps GraphQL RATE_LIMITED", () => {

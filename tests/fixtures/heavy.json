@@ -2184,7 +2184,7 @@
         {
           "repository": {
             "nameWithOwner": "sindresorhus/awesome",
-            "stargazerCount": 548836,
+            "stargazerCount": 548837,
             "isPrivate": false,
             "primaryLanguage": null
           },
@@ -3441,7 +3441,8 @@
       "nodes": [
         {
           "name": "awesome",
-          "stargazerCount": 548836,
+          "isFork": false,
+          "stargazerCount": 548837,
           "forkCount": 38913,
           "languages": {
             "edges": []
@@ -3449,6 +3450,7 @@
         },
         {
           "name": "awesome-nodejs",
+          "isFork": false,
           "stargazerCount": 67743,
           "forkCount": 6242,
           "languages": {
@@ -3457,6 +3459,7 @@
         },
         {
           "name": "awesome-electron",
+          "isFork": false,
           "stargazerCount": 27384,
           "forkCount": 2072,
           "languages": {
@@ -3465,6 +3468,7 @@
         },
         {
           "name": "quick-look-plugins",
+          "isFork": false,
           "stargazerCount": 18829,
           "forkCount": 549,
           "languages": {
@@ -3473,6 +3477,7 @@
         },
         {
           "name": "type-fest",
+          "isFork": false,
           "stargazerCount": 17575,
           "forkCount": 746,
           "languages": {
@@ -3496,6 +3501,7 @@
         },
         {
           "name": "ky",
+          "isFork": false,
           "stargazerCount": 17311,
           "forkCount": 975,
           "languages": {
@@ -3512,6 +3518,7 @@
         },
         {
           "name": "got",
+          "isFork": false,
           "stargazerCount": 14971,
           "forkCount": 1130,
           "languages": {
@@ -3528,6 +3535,7 @@
         },
         {
           "name": "pure",
+          "isFork": false,
           "stargazerCount": 14486,
           "forkCount": 1004,
           "languages": {
@@ -3544,6 +3552,7 @@
         },
         {
           "name": "ora",
+          "isFork": false,
           "stargazerCount": 9781,
           "forkCount": 295,
           "languages": {
@@ -3560,6 +3569,7 @@
         },
         {
           "name": "pageres",
+          "isFork": false,
           "stargazerCount": 9727,
           "forkCount": 718,
           "languages": {
@@ -3590,6 +3600,7 @@
         },
         {
           "name": "github-markdown-css",
+          "isFork": false,
           "stargazerCount": 8963,
           "forkCount": 2061,
           "languages": {
@@ -3613,6 +3624,7 @@
         },
         {
           "name": "Gifski",
+          "isFork": false,
           "stargazerCount": 8621,
           "forkCount": 326,
           "languages": {
@@ -3664,6 +3676,7 @@
         },
         {
           "name": "execa",
+          "isFork": false,
           "stargazerCount": 7778,
           "forkCount": 725,
           "languages": {
@@ -3687,6 +3700,7 @@
         },
         {
           "name": "np",
+          "isFork": false,
           "stargazerCount": 7711,
           "forkCount": 313,
           "languages": {
@@ -3703,6 +3717,7 @@
         },
         {
           "name": "modern-normalize",
+          "isFork": false,
           "stargazerCount": 7451,
           "forkCount": 401,
           "languages": {
@@ -3733,6 +3748,7 @@
         },
         {
           "name": "caprine",
+          "isFork": false,
           "stargazerCount": 7428,
           "forkCount": 619,
           "languages": {
@@ -3763,6 +3779,7 @@
         },
         {
           "name": "screenfull",
+          "isFork": false,
           "stargazerCount": 7136,
           "forkCount": 679,
           "languages": {
@@ -3793,6 +3810,7 @@
         },
         {
           "name": "fkill-cli",
+          "isFork": false,
           "stargazerCount": 7014,
           "forkCount": 223,
           "languages": {
@@ -3809,6 +3827,7 @@
         },
         {
           "name": "query-string",
+          "isFork": false,
           "stargazerCount": 6918,
           "forkCount": 457,
           "languages": {
@@ -3832,6 +3851,7 @@
         },
         {
           "name": "awesome-chatgpt",
+          "isFork": false,
           "stargazerCount": 6528,
           "forkCount": 502,
           "languages": {
@@ -3840,6 +3860,7 @@
         },
         {
           "name": "create-dmg",
+          "isFork": false,
           "stargazerCount": 5400,
           "forkCount": 221,
           "languages": {
@@ -3863,6 +3884,7 @@
         },
         {
           "name": "eslint-plugin-unicorn",
+          "isFork": false,
           "stargazerCount": 5304,
           "forkCount": 500,
           "languages": {
@@ -3879,6 +3901,7 @@
         },
         {
           "name": "awesome-scifi",
+          "isFork": false,
           "stargazerCount": 5183,
           "forkCount": 275,
           "languages": {
@@ -3887,6 +3910,7 @@
         },
         {
           "name": "promise-fun",
+          "isFork": false,
           "stargazerCount": 5181,
           "forkCount": 139,
           "languages": {
@@ -3895,6 +3919,7 @@
         },
         {
           "name": "css-in-readme-like-wat",
+          "isFork": false,
           "stargazerCount": 5152,
           "forkCount": 1740,
           "languages": {
@@ -3903,6 +3928,7 @@
         },
         {
           "name": "electron-store",
+          "isFork": false,
           "stargazerCount": 5032,
           "forkCount": 167,
           "languages": {
@@ -3919,6 +3945,7 @@
         },
         {
           "name": "awesome-npm",
+          "isFork": false,
           "stargazerCount": 4763,
           "forkCount": 277,
           "languages": {
@@ -3927,6 +3954,7 @@
         },
         {
           "name": "file-type",
+          "isFork": false,
           "stargazerCount": 4348,
           "forkCount": 395,
           "languages": {
@@ -3964,6 +3992,7 @@
         },
         {
           "name": "p-queue",
+          "isFork": false,
           "stargazerCount": 4309,
           "forkCount": 237,
           "languages": {
@@ -3980,6 +4009,7 @@
         },
         {
           "name": "Plash",
+          "isFork": false,
           "stargazerCount": 4043,
           "forkCount": 162,
           "languages": {
@@ -3988,6 +4018,7 @@
         },
         {
           "name": "speed-test",
+          "isFork": false,
           "stargazerCount": 3944,
           "forkCount": 170,
           "languages": {
@@ -4004,6 +4035,7 @@
         },
         {
           "name": "ow",
+          "isFork": false,
           "stargazerCount": 3861,
           "forkCount": 111,
           "languages": {
@@ -4027,6 +4059,7 @@
         },
         {
           "name": "meow",
+          "isFork": false,
           "stargazerCount": 3723,
           "forkCount": 153,
           "languages": {
@@ -4050,6 +4083,7 @@
         },
         {
           "name": "open",
+          "isFork": false,
           "stargazerCount": 3527,
           "forkCount": 267,
           "languages": {
@@ -4073,6 +4107,7 @@
         },
         {
           "name": "Actions",
+          "isFork": false,
           "stargazerCount": 3082,
           "forkCount": 153,
           "languages": {
@@ -4081,6 +4116,7 @@
         },
         {
           "name": "p-limit",
+          "isFork": false,
           "stargazerCount": 2950,
           "forkCount": 557,
           "languages": {
@@ -4104,6 +4140,7 @@
         },
         {
           "name": "cli-spinners",
+          "isFork": false,
           "stargazerCount": 2947,
           "forkCount": 132,
           "languages": {
@@ -4120,6 +4157,7 @@
         },
         {
           "name": "fast-cli",
+          "isFork": false,
           "stargazerCount": 2898,
           "forkCount": 124,
           "languages": {
@@ -4143,6 +4181,7 @@
         },
         {
           "name": "globby",
+          "isFork": false,
           "stargazerCount": 2798,
           "forkCount": 283,
           "languages": {
@@ -4166,6 +4205,7 @@
         },
         {
           "name": "KeyboardShortcuts",
+          "isFork": false,
           "stargazerCount": 2746,
           "forkCount": 253,
           "languages": {
@@ -4182,6 +4222,7 @@
         },
         {
           "name": "slugify",
+          "isFork": false,
           "stargazerCount": 2713,
           "forkCount": 114,
           "languages": {
@@ -4198,6 +4239,7 @@
         },
         {
           "name": "trash",
+          "isFork": false,
           "stargazerCount": 2667,
           "forkCount": 82,
           "languages": {
@@ -4221,6 +4263,7 @@
         },
         {
           "name": "alfy",
+          "isFork": false,
           "stargazerCount": 2655,
           "forkCount": 103,
           "languages": {
@@ -4251,6 +4294,7 @@
         },
         {
           "name": "guides",
+          "isFork": false,
           "stargazerCount": 2522,
           "forkCount": 437,
           "languages": {
@@ -4259,6 +4303,7 @@
         },
         {
           "name": "Defaults",
+          "isFork": false,
           "stargazerCount": 2506,
           "forkCount": 166,
           "languages": {
@@ -4275,6 +4320,7 @@
         },
         {
           "name": "awesome-whisper",
+          "isFork": false,
           "stargazerCount": 2442,
           "forkCount": 267,
           "languages": {
@@ -4283,6 +4329,7 @@
         },
         {
           "name": "emoj",
+          "isFork": false,
           "stargazerCount": 2428,
           "forkCount": 65,
           "languages": {
@@ -4306,6 +4353,7 @@
         },
         {
           "name": "devtools-detect",
+          "isFork": false,
           "stargazerCount": 2130,
           "forkCount": 218,
           "languages": {
@@ -4336,6 +4384,7 @@
         },
         {
           "name": "emittery",
+          "isFork": false,
           "stargazerCount": 2080,
           "forkCount": 83,
           "languages": {
@@ -4359,6 +4408,7 @@
         },
         {
           "name": "on-change",
+          "isFork": false,
           "stargazerCount": 2031,
           "forkCount": 85,
           "languages": {
@@ -4375,6 +4425,7 @@
         },
         {
           "name": "capture-website",
+          "isFork": false,
           "stargazerCount": 2007,
           "forkCount": 142,
           "languages": {
@@ -4412,6 +4463,7 @@
         },
         {
           "name": "notifier-for-github",
+          "isFork": false,
           "stargazerCount": 1999,
           "forkCount": 148,
           "languages": {
@@ -4442,6 +4494,7 @@
         },
         {
           "name": "clipboardy",
+          "isFork": false,
           "stargazerCount": 1981,
           "forkCount": 72,
           "languages": {
@@ -4458,6 +4511,7 @@
         },
         {
           "name": "touch-bar-simulator",
+          "isFork": false,
           "stargazerCount": 1935,
           "forkCount": 86,
           "languages": {
@@ -4488,6 +4542,7 @@
         },
         {
           "name": "gulp-imagemin",
+          "isFork": false,
           "stargazerCount": 1904,
           "forkCount": 155,
           "languages": {
@@ -4504,6 +4559,7 @@
         },
         {
           "name": "update-notifier",
+          "isFork": false,
           "stargazerCount": 1814,
           "forkCount": 162,
           "languages": {
@@ -4520,6 +4576,7 @@
         },
         {
           "name": "is",
+          "isFork": false,
           "stargazerCount": 1803,
           "forkCount": 217,
           "languages": {
@@ -4536,6 +4593,7 @@
         },
         {
           "name": "editorconfig-sublime",
+          "isFork": false,
           "stargazerCount": 1775,
           "forkCount": 112,
           "languages": {
@@ -4552,6 +4610,7 @@
         },
         {
           "name": "pageres-cli",
+          "isFork": false,
           "stargazerCount": 1745,
           "forkCount": 71,
           "languages": {
@@ -4568,6 +4627,7 @@
         },
         {
           "name": "boxen",
+          "isFork": false,
           "stargazerCount": 1677,
           "forkCount": 59,
           "languages": {
@@ -4591,6 +4651,7 @@
         },
         {
           "name": "electron-boilerplate",
+          "isFork": false,
           "stargazerCount": 1639,
           "forkCount": 164,
           "languages": {
@@ -4621,6 +4682,7 @@
         },
         {
           "name": "LaunchAtLogin-Legacy",
+          "isFork": false,
           "stargazerCount": 1610,
           "forkCount": 126,
           "languages": {
@@ -4651,6 +4713,7 @@
         },
         {
           "name": "iterm2-snazzy",
+          "isFork": false,
           "stargazerCount": 1573,
           "forkCount": 63,
           "languages": {
@@ -4659,6 +4722,7 @@
         },
         {
           "name": "Settings",
+          "isFork": false,
           "stargazerCount": 1560,
           "forkCount": 124,
           "languages": {
@@ -4675,6 +4739,7 @@
         },
         {
           "name": "gulp-rev",
+          "isFork": false,
           "stargazerCount": 1537,
           "forkCount": 204,
           "languages": {
@@ -4691,6 +4756,7 @@
         },
         {
           "name": "p-map",
+          "isFork": false,
           "stargazerCount": 1522,
           "forkCount": 89,
           "languages": {
@@ -4714,6 +4780,7 @@
         },
         {
           "name": "pify",
+          "isFork": false,
           "stargazerCount": 1502,
           "forkCount": 72,
           "languages": {
@@ -4737,6 +4804,7 @@
         },
         {
           "name": "hyper-snazzy",
+          "isFork": false,
           "stargazerCount": 1494,
           "forkCount": 72,
           "languages": {
@@ -4753,6 +4821,7 @@
         },
         {
           "name": "amas",
+          "isFork": false,
           "stargazerCount": 1483,
           "forkCount": 219,
           "languages": {
@@ -4761,6 +4830,7 @@
         },
         {
           "name": "electron-context-menu",
+          "isFork": false,
           "stargazerCount": 1478,
           "forkCount": 166,
           "languages": {
@@ -4784,6 +4854,7 @@
         },
         {
           "name": "conf",
+          "isFork": false,
           "stargazerCount": 1460,
           "forkCount": 143,
           "languages": {
@@ -4800,6 +4871,7 @@
         },
         {
           "name": "trash-cli",
+          "isFork": false,
           "stargazerCount": 1421,
           "forkCount": 39,
           "languages": {
@@ -4816,6 +4888,7 @@
         },
         {
           "name": "System-Color-Picker",
+          "isFork": false,
           "stargazerCount": 1420,
           "forkCount": 67,
           "languages": {
@@ -4824,6 +4897,7 @@
         },
         {
           "name": "multiline",
+          "isFork": false,
           "stargazerCount": 1399,
           "forkCount": 64,
           "languages": {
@@ -4840,6 +4914,7 @@
         },
         {
           "name": "DockProgress",
+          "isFork": false,
           "stargazerCount": 1359,
           "forkCount": 56,
           "languages": {
@@ -4856,6 +4931,7 @@
         },
         {
           "name": "is-online",
+          "isFork": false,
           "stargazerCount": 1356,
           "forkCount": 88,
           "languages": {
@@ -4879,6 +4955,7 @@
         },
         {
           "name": "del",
+          "isFork": false,
           "stargazerCount": 1348,
           "forkCount": 69,
           "languages": {
@@ -4902,6 +4979,7 @@
         },
         {
           "name": "electron-util",
+          "isFork": false,
           "stargazerCount": 1335,
           "forkCount": 65,
           "languages": {
@@ -4932,6 +5010,7 @@
         },
         {
           "name": "pretty-bytes",
+          "isFork": false,
           "stargazerCount": 1320,
           "forkCount": 97,
           "languages": {
@@ -4955,6 +5034,7 @@
         },
         {
           "name": "refined-twitter",
+          "isFork": false,
           "stargazerCount": 1295,
           "forkCount": 87,
           "languages": {
@@ -4985,6 +5065,7 @@
         },
         {
           "name": "ponyfill",
+          "isFork": false,
           "stargazerCount": 1285,
           "forkCount": 27,
           "languages": {
@@ -4993,6 +5074,7 @@
         },
         {
           "name": "pretty-ms",
+          "isFork": false,
           "stargazerCount": 1219,
           "forkCount": 71,
           "languages": {
@@ -5016,6 +5098,7 @@
         },
         {
           "name": "electron-dl",
+          "isFork": false,
           "stargazerCount": 1208,
           "forkCount": 138,
           "languages": {
@@ -5039,6 +5122,7 @@
         },
         {
           "name": "log-update",
+          "isFork": false,
           "stargazerCount": 1170,
           "forkCount": 42,
           "languages": {
@@ -5062,6 +5146,7 @@
         },
         {
           "name": "memoize",
+          "isFork": false,
           "stargazerCount": 1169,
           "forkCount": 55,
           "languages": {
@@ -5078,6 +5163,7 @@
         },
         {
           "name": "terminal-image",
+          "isFork": false,
           "stargazerCount": 1133,
           "forkCount": 30,
           "languages": {
@@ -5094,6 +5180,7 @@
         },
         {
           "name": "wallpaper",
+          "isFork": false,
           "stargazerCount": 1089,
           "forkCount": 92,
           "languages": {
@@ -5117,6 +5204,7 @@
         },
         {
           "name": "anatine",
+          "isFork": false,
           "stargazerCount": 1081,
           "forkCount": 76,
           "languages": {
@@ -5140,6 +5228,7 @@
         },
         {
           "name": "public-ip",
+          "isFork": false,
           "stargazerCount": 1059,
           "forkCount": 70,
           "languages": {
@@ -5163,6 +5252,7 @@
         },
         {
           "name": "copy-text-to-clipboard",
+          "isFork": false,
           "stargazerCount": 1048,
           "forkCount": 218,
           "languages": {
@@ -5193,6 +5283,7 @@
         },
         {
           "name": "p-retry",
+          "isFork": false,
           "stargazerCount": 1042,
           "forkCount": 93,
           "languages": {
@@ -5216,6 +5307,7 @@
         },
         {
           "name": "grunt-sass",
+          "isFork": false,
           "stargazerCount": 1013,
           "forkCount": 206,
           "languages": {
@@ -5239,6 +5331,7 @@
         },
         {
           "name": "css-extras",
+          "isFork": false,
           "stargazerCount": 976,
           "forkCount": 16,
           "languages": {
@@ -5269,6 +5362,7 @@
         },
         {
           "name": "hasha",
+          "isFork": false,
           "stargazerCount": 953,
           "forkCount": 34,
           "languages": {
@@ -5285,6 +5379,7 @@
         },
         {
           "name": "gulp-app",
+          "isFork": false,
           "stargazerCount": 944,
           "forkCount": 41,
           "languages": {
@@ -5301,6 +5396,7 @@
         },
         {
           "name": "grunt-shell",
+          "isFork": false,
           "stargazerCount": 941,
           "forkCount": 125,
           "languages": {
@@ -5317,6 +5413,7 @@
         },
         {
           "name": "get-port",
+          "isFork": false,
           "stargazerCount": 930,
           "forkCount": 65,
           "languages": {
@@ -5340,6 +5437,7 @@
         },
         {
           "name": "get-windows",
+          "isFork": false,
           "stargazerCount": 926,
           "forkCount": 194,
           "languages": {
@@ -5384,6 +5482,7 @@
         },
         {
           "name": "load-grunt-tasks",
+          "isFork": false,
           "stargazerCount": 921,
           "forkCount": 57,
           "languages": {
@@ -5400,6 +5499,7 @@
         },
         {
           "name": "object-assign",
+          "isFork": false,
           "stargazerCount": 919,
           "forkCount": 74,
           "languages": {

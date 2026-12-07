@@ -2064,6 +2064,7 @@
       "nodes": [
         {
           "name": "chronic",
+          "isFork": false,
           "stargazerCount": 3254,
           "forkCount": 449,
           "languages": {
@@ -2080,6 +2081,7 @@
         },
         {
           "name": "god",
+          "isFork": false,
           "stargazerCount": 2219,
           "forkCount": 509,
           "languages": {
@@ -2131,6 +2133,7 @@
         },
         {
           "name": "grit",
+          "isFork": false,
           "stargazerCount": 2045,
           "forkCount": 510,
           "languages": {
@@ -2147,6 +2150,7 @@
         },
         {
           "name": "mojombo.github.io",
+          "isFork": false,
           "stargazerCount": 944,
           "forkCount": 798,
           "languages": {
@@ -2177,6 +2181,7 @@
         },
         {
           "name": "clippy",
+          "isFork": false,
           "stargazerCount": 937,
           "forkCount": 166,
           "languages": {
@@ -2185,6 +2190,7 @@
         },
         {
           "name": "tpw",
+          "isFork": false,
           "stargazerCount": 699,
           "forkCount": 525,
           "languages": {
@@ -2193,6 +2199,7 @@
         },
         {
           "name": "proxymachine",
+          "isFork": false,
           "stargazerCount": 590,
           "forkCount": 86,
           "languages": {
@@ -2209,6 +2216,7 @@
         },
         {
           "name": "ernie",
+          "isFork": false,
           "stargazerCount": 471,
           "forkCount": 51,
           "languages": {
@@ -2232,6 +2240,7 @@
         },
         {
           "name": "erlectricity",
+          "isFork": false,
           "stargazerCount": 353,
           "forkCount": 48,
           "languages": {
@@ -2269,6 +2278,7 @@
         },
         {
           "name": "tomdoc",
+          "isFork": false,
           "stargazerCount": 340,
           "forkCount": 43,
           "languages": {
@@ -2277,6 +2287,7 @@
         },
         {
           "name": "primer",
+          "isFork": false,
           "stargazerCount": 281,
           "forkCount": 17,
           "languages": {
@@ -2293,6 +2304,7 @@
         },
         {
           "name": "mustache.erl",
+          "isFork": false,
           "stargazerCount": 246,
           "forkCount": 51,
           "languages": {
@@ -2316,6 +2328,7 @@
         },
         {
           "name": "bert",
+          "isFork": false,
           "stargazerCount": 211,
           "forkCount": 60,
           "languages": {
@@ -2339,6 +2352,7 @@
         },
         {
           "name": "github-flavored-markdown",
+          "isFork": false,
           "stargazerCount": 190,
           "forkCount": 79,
           "languages": {
@@ -2347,6 +2361,7 @@
         },
         {
           "name": "bertrpc",
+          "isFork": false,
           "stargazerCount": 168,
           "forkCount": 21,
           "languages": {
@@ -2363,6 +2378,7 @@
         },
         {
           "name": "sf-vegetarian-restaurants",
+          "isFork": false,
           "stargazerCount": 143,
           "forkCount": 31,
           "languages": {
@@ -2371,6 +2387,7 @@
         },
         {
           "name": "rakegem",
+          "isFork": false,
           "stargazerCount": 129,
           "forkCount": 14,
           "languages": {
@@ -2387,6 +2404,7 @@
         },
         {
           "name": "egitd",
+          "isFork": false,
           "stargazerCount": 115,
           "forkCount": 16,
           "languages": {
@@ -2410,6 +2428,7 @@
         },
         {
           "name": "bert.erl",
+          "isFork": false,
           "stargazerCount": 101,
           "forkCount": 41,
           "languages": {
@@ -2426,6 +2445,7 @@
         },
         {
           "name": "asteroids",
+          "isFork": false,
           "stargazerCount": 94,
           "forkCount": 14,
           "languages": {
@@ -2456,6 +2476,7 @@
         },
         {
           "name": "gollum-demo",
+          "isFork": false,
           "stargazerCount": 77,
           "forkCount": 184,
           "languages": {
@@ -2472,6 +2493,7 @@
         },
         {
           "name": "rebar",
+          "isFork": false,
           "stargazerCount": 65,
           "forkCount": 8,
           "languages": {
@@ -2495,6 +2517,7 @@
         },
         {
           "name": "jquery",
+          "isFork": true,
           "stargazerCount": 42,
           "forkCount": 14,
           "languages": {
@@ -2503,6 +2526,7 @@
         },
         {
           "name": "yaws",
+          "isFork": false,
           "stargazerCount": 41,
           "forkCount": 26,
           "languages": {
@@ -2582,6 +2606,7 @@
         },
         {
           "name": "omniship",
+          "isFork": false,
           "stargazerCount": 39,
           "forkCount": 14,
           "languages": {
@@ -2598,6 +2623,7 @@
         },
         {
           "name": "glowstick",
+          "isFork": false,
           "stargazerCount": 36,
           "forkCount": 18,
           "languages": {
@@ -2614,6 +2640,7 @@
         },
         {
           "name": "mastering-git-basics",
+          "isFork": false,
           "stargazerCount": 35,
           "forkCount": 19,
           "languages": {
@@ -2630,6 +2657,7 @@
         },
         {
           "name": "octobeer",
+          "isFork": false,
           "stargazerCount": 28,
           "forkCount": 6,
           "languages": {
@@ -2638,6 +2666,7 @@
         },
         {
           "name": "cubesixel",
+          "isFork": false,
           "stargazerCount": 28,
           "forkCount": 4,
           "languages": {
@@ -2646,6 +2675,7 @@
         },
         {
           "name": "vanhelsing",
+          "isFork": false,
           "stargazerCount": 24,
           "forkCount": 4,
           "languages": {
@@ -2669,6 +2699,7 @@
         },
         {
           "name": "erlang_pipe",
+          "isFork": false,
           "stargazerCount": 20,
           "forkCount": 2,
           "languages": {
@@ -2685,6 +2716,7 @@
         },
         {
           "name": "fixture-scenarios",
+          "isFork": false,
           "stargazerCount": 19,
           "forkCount": 11,
           "languages": {
@@ -2701,6 +2733,7 @@
         },
         {
           "name": "play",
+          "isFork": true,
           "stargazerCount": 18,
           "forkCount": 6,
           "languages": {
@@ -2709,6 +2742,7 @@
         },
         {
           "name": "v8",
+          "isFork": false,
           "stargazerCount": 18,
           "forkCount": 5,
           "languages": {
@@ -2746,6 +2780,7 @@
         },
         {
           "name": "learn-github",
+          "isFork": true,
           "stargazerCount": 18,
           "forkCount": 5,
           "languages": {
@@ -2776,6 +2811,7 @@
         },
         {
           "name": "homebrew",
+          "isFork": true,
           "stargazerCount": 14,
           "forkCount": 1,
           "languages": {
@@ -2813,6 +2849,7 @@
         },
         {
           "name": "pyberry",
+          "isFork": false,
           "stargazerCount": 14,
           "forkCount": 0,
           "languages": {
@@ -2821,6 +2858,7 @@
         },
         {
           "name": "eventmachine",
+          "isFork": true,
           "stargazerCount": 13,
           "forkCount": 4,
           "languages": {
@@ -2851,6 +2889,7 @@
         },
         {
           "name": "redcarpet",
+          "isFork": true,
           "stargazerCount": 11,
           "forkCount": 7,
           "languages": {
@@ -2881,6 +2920,7 @@
         },
         {
           "name": "scoped",
+          "isFork": false,
           "stargazerCount": 11,
           "forkCount": 5,
           "languages": {
@@ -2897,6 +2937,7 @@
         },
         {
           "name": "git",
+          "isFork": true,
           "stargazerCount": 11,
           "forkCount": 5,
           "languages": {
@@ -2905,6 +2946,7 @@
         },
         {
           "name": "30daysoflaptops.github.io",
+          "isFork": false,
           "stargazerCount": 9,
           "forkCount": 4,
           "languages": {
@@ -2928,6 +2970,7 @@
         },
         {
           "name": "erlenmeyer",
+          "isFork": true,
           "stargazerCount": 9,
           "forkCount": 0,
           "languages": {
@@ -2944,6 +2987,7 @@
         },
         {
           "name": "git-bzr",
+          "isFork": true,
           "stargazerCount": 8,
           "forkCount": 2,
           "languages": {
@@ -2952,6 +2996,7 @@
         },
         {
           "name": "benbalter.github.com",
+          "isFork": true,
           "stargazerCount": 7,
           "forkCount": 6,
           "languages": {
@@ -2996,6 +3041,7 @@
         },
         {
           "name": "mojombo.github.com",
+          "isFork": false,
           "stargazerCount": 7,
           "forkCount": 15,
           "languages": {
@@ -3004,6 +3050,7 @@
         },
         {
           "name": "bower",
+          "isFork": true,
           "stargazerCount": 7,
           "forkCount": 3,
           "languages": {
@@ -3027,6 +3074,7 @@
         },
         {
           "name": "otp",
+          "isFork": true,
           "stargazerCount": 7,
           "forkCount": 3,
           "languages": {
@@ -3106,6 +3154,7 @@
         },
         {
           "name": "erlectricity-presentation",
+          "isFork": false,
           "stargazerCount": 6,
           "forkCount": 4,
           "languages": {
@@ -3114,6 +3163,7 @@
         },
         {
           "name": "github-gem",
+          "isFork": true,
           "stargazerCount": 6,
           "forkCount": 0,
           "languages": {
@@ -3130,6 +3180,7 @@
         },
         {
           "name": "conceptual_algorithms",
+          "isFork": false,
           "stargazerCount": 6,
           "forkCount": 2,
           "languages": {
@@ -3138,6 +3189,7 @@
         },
         {
           "name": "jamstack.org",
+          "isFork": true,
           "stargazerCount": 5,
           "forkCount": 0,
           "languages": {
@@ -3168,6 +3220,7 @@
         },
         {
           "name": "sample-rpc-server",
+          "isFork": true,
           "stargazerCount": 5,
           "forkCount": 2,
           "languages": {
@@ -3176,6 +3229,7 @@
         },
         {
           "name": "mojombo",
+          "isFork": false,
           "stargazerCount": 4,
           "forkCount": 1,
           "languages": {
@@ -3184,6 +3238,7 @@
         },
         {
           "name": "osd-street-center-line",
+          "isFork": true,
           "stargazerCount": 4,
           "forkCount": 3,
           "languages": {
@@ -3214,6 +3269,7 @@
         },
         {
           "name": "endo",
+          "isFork": false,
           "stargazerCount": 4,
           "forkCount": 2,
           "languages": {
@@ -3222,6 +3278,7 @@
         },
         {
           "name": "fakegem",
+          "isFork": false,
           "stargazerCount": 4,
           "forkCount": 1,
           "languages": {
@@ -3238,6 +3295,7 @@
         },
         {
           "name": "JLC-Plugin-for-KiCad",
+          "isFork": true,
           "stargazerCount": 3,
           "forkCount": 0,
           "languages": {
@@ -3254,6 +3312,7 @@
         },
         {
           "name": "WorldAfterCapital",
+          "isFork": true,
           "stargazerCount": 3,
           "forkCount": 2,
           "languages": {
@@ -3270,6 +3329,7 @@
         },
         {
           "name": "linguist",
+          "isFork": true,
           "stargazerCount": 3,
           "forkCount": 1,
           "languages": {
@@ -3293,6 +3353,7 @@
         },
         {
           "name": "rsese.github.com",
+          "isFork": true,
           "stargazerCount": 3,
           "forkCount": 2,
           "languages": {
@@ -3301,6 +3362,7 @@
         },
         {
           "name": "rw-test-mailer",
+          "isFork": true,
           "stargazerCount": 2,
           "forkCount": 0,
           "languages": {
@@ -3345,6 +3407,7 @@
         },
         {
           "name": "docz-website",
+          "isFork": true,
           "stargazerCount": 2,
           "forkCount": 0,
           "languages": {
@@ -3375,6 +3438,7 @@
         },
         {
           "name": "toml.tmbundle",
+          "isFork": true,
           "stargazerCount": 2,
           "forkCount": 3,
           "languages": {
@@ -3383,6 +3447,7 @@
         },
         {
           "name": "Syntax",
+          "isFork": true,
           "stargazerCount": 1,
           "forkCount": 0,
           "languages": {
@@ -3406,6 +3471,7 @@
         },
         {
           "name": "toml-test",
+          "isFork": true,
           "stargazerCount": 1,
           "forkCount": 2,
           "languages": {

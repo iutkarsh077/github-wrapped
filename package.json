@@ -13,7 +13,8 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "check": "pnpm lint && pnpm typecheck && pnpm test",
-    "fetch-raw": "tsx --env-file-if-exists=.env --env-file-if-exists=.env.local scripts/fetch-raw.ts"
+    "fetch-raw": "tsx --env-file-if-exists=.env --env-file-if-exists=.env.local scripts/fetch-raw.ts",
+    "compute": "tsx scripts/compute.ts"
   },
   "dependencies": {
     "@octokit/graphql": "^9.0.6",

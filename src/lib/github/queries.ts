@@ -58,6 +58,7 @@ export const WRAPPED_QUERY = /* GraphQL */ `
         totalCount
         nodes {
           name
+          isFork
           stargazerCount
           forkCount
           languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {

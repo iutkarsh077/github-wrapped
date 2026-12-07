@@ -1929,7 +1929,7 @@
         {
           "repository": {
             "nameWithOwner": "torvalds/linux",
-            "stargazerCount": 257634,
+            "stargazerCount": 257635,
             "isPrivate": false,
             "primaryLanguage": {
               "name": "C",
@@ -2017,7 +2017,8 @@
       "nodes": [
         {
           "name": "linux",
-          "stargazerCount": 257634,
+          "isFork": false,
+          "stargazerCount": 257635,
           "forkCount": 67178,
           "languages": {
             "edges": [
@@ -2096,6 +2097,7 @@
         },
         {
           "name": "AudioNoise",
+          "isFork": false,
           "stargazerCount": 4541,
           "forkCount": 232,
           "languages": {
@@ -2126,6 +2128,7 @@
         },
         {
           "name": "GuitarPedal",
+          "isFork": false,
           "stargazerCount": 2542,
           "forkCount": 142,
           "languages": {
@@ -2198,6 +2201,7 @@
         },
         {
           "name": "uemacs",
+          "isFork": false,
           "stargazerCount": 2212,
           "forkCount": 332,
           "languages": {
@@ -2228,6 +2232,7 @@
         },
         {
           "name": "test-tlb",
+          "isFork": false,
           "stargazerCount": 1096,
           "forkCount": 225,
           "languages": {
@@ -2251,6 +2256,7 @@
         },
         {
           "name": "pesconvert",
+          "isFork": false,
           "stargazerCount": 597,
           "forkCount": 79,
           "languages": {
@@ -2274,6 +2280,7 @@
         },
         {
           "name": "1590A",
+          "isFork": false,
           "stargazerCount": 588,
           "forkCount": 23,
           "languages": {
@@ -2290,6 +2297,7 @@
         },
         {
           "name": "subsurface-for-dirk",
+          "isFork": true,
           "stargazerCount": 486,
           "forkCount": 70,
           "languages": {
@@ -2369,6 +2377,7 @@
         },
         {
           "name": "libdc-for-dirk",
+          "isFork": true,
           "stargazerCount": 414,
           "forkCount": 52,
           "languages": {
@@ -2406,6 +2415,7 @@
         },
         {
           "name": "HunspellColorize",
+          "isFork": false,
           "stargazerCount": 405,
           "forkCount": 24,
           "languages": {
@@ -2429,6 +2439,7 @@
         },
         {
           "name": "libgit2",
+          "isFork": true,
           "stargazerCount": 405,
           "forkCount": 29,
           "languages": {
@@ -2466,6 +2477,7 @@
         },
         {
           "name": "ScrollWheel",
+          "isFork": false,
           "stargazerCount": 389,
           "forkCount": 15,
           "languages": {
@@ -2496,6 +2508,7 @@
         },
         {
           "name": "makera-pcb",
+          "isFork": true,
           "stargazerCount": 64,
           "forkCount": 4,
           "languages": {

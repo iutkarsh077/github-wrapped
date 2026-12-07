@@ -2064,6 +2064,7 @@
       "nodes": [
         {
           "name": "Spoon-Knife",
+          "isFork": false,
           "stargazerCount": 14267,
           "forkCount": 162031,
           "languages": {
@@ -2087,6 +2088,7 @@
         },
         {
           "name": "Hello-World",
+          "isFork": false,
           "stargazerCount": 4096,
           "forkCount": 7918,
           "languages": {
@@ -2095,6 +2097,7 @@
         },
         {
           "name": "octocat.github.io",
+          "isFork": false,
           "stargazerCount": 1222,
           "forkCount": 624,
           "languages": {
@@ -2125,6 +2128,7 @@
         },
         {
           "name": "hello-worId",
+          "isFork": false,
           "stargazerCount": 850,
           "forkCount": 321,
           "languages": {
@@ -2133,6 +2137,7 @@
         },
         {
           "name": "linguist",
+          "isFork": true,
           "stargazerCount": 788,
           "forkCount": 292,
           "languages": {
@@ -2156,6 +2161,7 @@
         },
         {
           "name": "git-consortium",
+          "isFork": false,
           "stargazerCount": 640,
           "forkCount": 213,
           "languages": {
@@ -2164,6 +2170,7 @@
         },
         {
           "name": "test-repo1",
+          "isFork": false,
           "stargazerCount": 514,
           "forkCount": 62,
           "languages": {
@@ -2172,6 +2179,7 @@
         },
         {
           "name": "boysenberry-repo-1",
+          "isFork": true,
           "stargazerCount": 497,
           "forkCount": 34,
           "languages": {

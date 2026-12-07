@@ -2667,6 +2667,7 @@
       "nodes": [
         {
           "name": "react-hot-loader",
+          "isFork": false,
           "stargazerCount": 12147,
           "forkCount": 771,
           "languages": {
@@ -2690,6 +2691,7 @@
         },
         {
           "name": "overreacted.io",
+          "isFork": false,
           "stargazerCount": 7273,
           "forkCount": 1697,
           "languages": {
@@ -2720,6 +2722,7 @@
         },
         {
           "name": "react-hot-boilerplate",
+          "isFork": false,
           "stargazerCount": 3877,
           "forkCount": 848,
           "languages": {
@@ -2743,6 +2746,7 @@
         },
         {
           "name": "react-transform-boilerplate",
+          "isFork": false,
           "stargazerCount": 3324,
           "forkCount": 408,
           "languages": {
@@ -2766,6 +2770,7 @@
         },
         {
           "name": "whatthefuck.is",
+          "isFork": false,
           "stargazerCount": 3031,
           "forkCount": 111,
           "languages": {
@@ -2789,6 +2794,7 @@
         },
         {
           "name": "react-makes-you-sad",
+          "isFork": false,
           "stargazerCount": 2064,
           "forkCount": 102,
           "languages": {
@@ -2805,6 +2811,7 @@
         },
         {
           "name": "react-document-title",
+          "isFork": false,
           "stargazerCount": 1844,
           "forkCount": 101,
           "languages": {
@@ -2821,6 +2828,7 @@
         },
         {
           "name": "flux-react-router-example",
+          "isFork": false,
           "stargazerCount": 1417,
           "forkCount": 171,
           "languages": {
@@ -2844,6 +2852,7 @@
         },
         {
           "name": "react-side-effect",
+          "isFork": false,
           "stargazerCount": 1214,
           "forkCount": 74,
           "languages": {
@@ -2860,6 +2869,7 @@
         },
         {
           "name": "rscexplorer",
+          "isFork": false,
           "stargazerCount": 1115,
           "forkCount": 29,
           "languages": {
@@ -2897,6 +2907,7 @@
         },
         {
           "name": "babel-plugin-react-transform",
+          "isFork": false,
           "stargazerCount": 1069,
           "forkCount": 86,
           "languages": {
@@ -2913,6 +2924,7 @@
         },
         {
           "name": "suspense-experimental-github-demo",
+          "isFork": false,
           "stargazerCount": 794,
           "forkCount": 40,
           "languages": {
@@ -2943,6 +2955,7 @@
         },
         {
           "name": "todos",
+          "isFork": false,
           "stargazerCount": 785,
           "forkCount": 301,
           "languages": {
@@ -2966,6 +2979,7 @@
         },
         {
           "name": "react-transform-hmr",
+          "isFork": false,
           "stargazerCount": 762,
           "forkCount": 57,
           "languages": {
@@ -2982,6 +2996,7 @@
         },
         {
           "name": "subliminal",
+          "isFork": false,
           "stargazerCount": 622,
           "forkCount": 24,
           "languages": {
@@ -2990,6 +3005,7 @@
         },
         {
           "name": "react-proxy",
+          "isFork": false,
           "stargazerCount": 452,
           "forkCount": 42,
           "languages": {
@@ -3006,6 +3022,7 @@
         },
         {
           "name": "react-pure-render",
+          "isFork": false,
           "stargazerCount": 447,
           "forkCount": 26,
           "languages": {
@@ -3029,6 +3046,7 @@
         },
         {
           "name": "redux-devtools-dock-monitor",
+          "isFork": false,
           "stargazerCount": 401,
           "forkCount": 44,
           "languages": {
@@ -3045,6 +3063,7 @@
         },
         {
           "name": "library-boilerplate",
+          "isFork": false,
           "stargazerCount": 383,
           "forkCount": 38,
           "languages": {
@@ -3068,6 +3087,7 @@
         },
         {
           "name": "redux-devtools-log-monitor",
+          "isFork": false,
           "stargazerCount": 304,
           "forkCount": 65,
           "languages": {
@@ -3084,6 +3104,7 @@
         },
         {
           "name": "react-lag-radar",
+          "isFork": false,
           "stargazerCount": 295,
           "forkCount": 5,
           "languages": {
@@ -3100,6 +3121,7 @@
         },
         {
           "name": "react-blessed-hot-motion",
+          "isFork": false,
           "stargazerCount": 276,
           "forkCount": 17,
           "languages": {
@@ -3116,6 +3138,7 @@
         },
         {
           "name": "ama",
+          "isFork": true,
           "stargazerCount": 223,
           "forkCount": 5,
           "languages": {
@@ -3124,6 +3147,7 @@
         },
         {
           "name": "promise-loader",
+          "isFork": false,
           "stargazerCount": 214,
           "forkCount": 14,
           "languages": {
@@ -3140,6 +3164,7 @@
         },
         {
           "name": "react-transform-catch-errors",
+          "isFork": false,
           "stargazerCount": 184,
           "forkCount": 20,
           "languages": {
@@ -3156,6 +3181,7 @@
         },
         {
           "name": "react-elmish-example",
+          "isFork": false,
           "stargazerCount": 170,
           "forkCount": 10,
           "languages": {
@@ -3172,6 +3198,7 @@
         },
         {
           "name": "react-deep-force-update",
+          "isFork": false,
           "stargazerCount": 120,
           "forkCount": 19,
           "languages": {
@@ -3188,6 +3215,7 @@
         },
         {
           "name": "awesome-made-by-russians",
+          "isFork": true,
           "stargazerCount": 102,
           "forkCount": 9,
           "languages": {
@@ -3196,6 +3224,7 @@
         },
         {
           "name": "gitbook-plugin-prism",
+          "isFork": false,
           "stargazerCount": 89,
           "forkCount": 26,
           "languages": {
@@ -3219,6 +3248,7 @@
         },
         {
           "name": "react-hot-api",
+          "isFork": false,
           "stargazerCount": 88,
           "forkCount": 21,
           "languages": {
@@ -3242,6 +3272,7 @@
         },
         {
           "name": "react",
+          "isFork": true,
           "stargazerCount": 87,
           "forkCount": 26,
           "languages": {
@@ -3307,6 +3338,7 @@
         },
         {
           "name": "the-redux-journey",
+          "isFork": false,
           "stargazerCount": 87,
           "forkCount": 15,
           "languages": {
@@ -3337,6 +3369,7 @@
         },
         {
           "name": "workshop",
+          "isFork": false,
           "stargazerCount": 85,
           "forkCount": 13,
           "languages": {
@@ -3360,6 +3393,7 @@
         },
         {
           "name": "react-stateful",
+          "isFork": false,
           "stargazerCount": 85,
           "forkCount": 4,
           "languages": {
@@ -3383,6 +3417,7 @@
         },
         {
           "name": "woodshed",
+          "isFork": false,
           "stargazerCount": 71,
           "forkCount": 0,
           "languages": {
@@ -3413,6 +3448,7 @@
         },
         {
           "name": "ukraine-timemap",
+          "isFork": true,
           "stargazerCount": 69,
           "forkCount": 6,
           "languages": {
@@ -3457,6 +3493,7 @@
         },
         {
           "name": "react-transform",
+          "isFork": false,
           "stargazerCount": 69,
           "forkCount": 2,
           "languages": {
@@ -3465,6 +3502,7 @@
         },
         {
           "name": "js-must-watch",
+          "isFork": true,
           "stargazerCount": 63,
           "forkCount": 12,
           "languages": {
@@ -3473,6 +3511,7 @@
         },
         {
           "name": "disposables",
+          "isFork": false,
           "stargazerCount": 63,
           "forkCount": 7,
           "languages": {
@@ -3496,6 +3535,7 @@
         },
         {
           "name": "conway-refinement",
+          "isFork": false,
           "stargazerCount": 58,
           "forkCount": 5,
           "languages": {
@@ -3568,6 +3608,7 @@
         },
         {
           "name": "analysis-solutions",
+          "isFork": true,
           "stargazerCount": 49,
           "forkCount": 0,
           "languages": {
@@ -3605,6 +3646,7 @@
         },
         {
           "name": "create-react-app",
+          "isFork": true,
           "stargazerCount": 37,
           "forkCount": 11,
           "languages": {
@@ -3649,6 +3691,7 @@
         },
         {
           "name": "redux-devtools-themes",
+          "isFork": false,
           "stargazerCount": 35,
           "forkCount": 7,
           "languages": {
@@ -3665,6 +3708,7 @@
         },
         {
           "name": "base16-js",
+          "isFork": false,
           "stargazerCount": 34,
           "forkCount": 12,
           "languages": {
@@ -3681,6 +3725,7 @@
         },
         {
           "name": "react-freeze",
+          "isFork": true,
           "stargazerCount": 32,
           "forkCount": 4,
           "languages": {
@@ -3697,6 +3742,7 @@
         },
         {
           "name": "website",
+          "isFork": true,
           "stargazerCount": 32,
           "forkCount": 8,
           "languages": {
@@ -3748,6 +3794,7 @@
         },
         {
           "name": "redux-react-hook",
+          "isFork": true,
           "stargazerCount": 25,
           "forkCount": 8,
           "languages": {
@@ -3778,6 +3825,7 @@
         },
         {
           "name": "react-tutorial-hot",
+          "isFork": true,
           "stargazerCount": 25,
           "forkCount": 5,
           "languages": {
@@ -3801,6 +3849,7 @@
         },
         {
           "name": "react-server-components-boilerplate",
+          "isFork": true,
           "stargazerCount": 23,
           "forkCount": 2,
           "languages": {
@@ -3838,6 +3887,7 @@
         },
         {
           "name": "react-cheat-sheet",
+          "isFork": true,
           "stargazerCount": 22,
           "forkCount": 3,
           "languages": {
@@ -3868,6 +3918,7 @@
         },
         {
           "name": "react-redux-universal-hot-example",
+          "isFork": true,
           "stargazerCount": 21,
           "forkCount": 2,
           "languages": {
@@ -3891,6 +3942,7 @@
         },
         {
           "name": "react-for-beginners",
+          "isFork": false,
           "stargazerCount": 20,
           "forkCount": 17,
           "languages": {
@@ -3921,6 +3973,7 @@
         },
         {
           "name": "podcast-player",
+          "isFork": true,
           "stargazerCount": 19,
           "forkCount": 3,
           "languages": {
@@ -3958,6 +4011,7 @@
         },
         {
           "name": "redux-tutorial",
+          "isFork": true,
           "stargazerCount": 19,
           "forkCount": 10,
           "languages": {
@@ -3974,6 +4028,7 @@
         },
         {
           "name": "redux-todomvc",
+          "isFork": true,
           "stargazerCount": 18,
           "forkCount": 5,
           "languages": {
@@ -3997,6 +4052,7 @@
         },
         {
           "name": "awesome-react",
+          "isFork": true,
           "stargazerCount": 18,
           "forkCount": 0,
           "languages": {
@@ -4005,6 +4061,7 @@
         },
         {
           "name": "next.js",
+          "isFork": true,
           "stargazerCount": 17,
           "forkCount": 6,
           "languages": {
@@ -4077,6 +4134,7 @@
         },
         {
           "name": "react-collapsed",
+          "isFork": true,
           "stargazerCount": 17,
           "forkCount": 3,
           "languages": {
@@ -4107,6 +4165,7 @@
         },
         {
           "name": "react-fractals",
+          "isFork": true,
           "stargazerCount": 17,
           "forkCount": 4,
           "languages": {
@@ -4137,6 +4196,7 @@
         },
         {
           "name": "awesome-redux",
+          "isFork": true,
           "stargazerCount": 17,
           "forkCount": 1,
           "languages": {
@@ -4145,6 +4205,7 @@
         },
         {
           "name": "awesome-create-react-app",
+          "isFork": true,
           "stargazerCount": 16,
           "forkCount": 6,
           "languages": {
@@ -4153,6 +4214,7 @@
         },
         {
           "name": "react-boilerplate",
+          "isFork": true,
           "stargazerCount": 16,
           "forkCount": 6,
           "languages": {
@@ -4190,6 +4252,7 @@
         },
         {
           "name": "react-native",
+          "isFork": true,
           "stargazerCount": 16,
           "forkCount": 4,
           "languages": {
@@ -4269,6 +4332,7 @@
         },
         {
           "name": "sc-bug-repro",
+          "isFork": false,
           "stargazerCount": 15,
           "forkCount": 1,
           "languages": {
@@ -4292,6 +4356,7 @@
         },
         {
           "name": "sandpack",
+          "isFork": true,
           "stargazerCount": 15,
           "forkCount": 2,
           "languages": {
@@ -4336,6 +4401,7 @@
         },
         {
           "name": "redux-auth-wrapper",
+          "isFork": true,
           "stargazerCount": 15,
           "forkCount": 3,
           "languages": {
@@ -4352,6 +4418,7 @@
         },
         {
           "name": "expo",
+          "isFork": true,
           "stargazerCount": 14,
           "forkCount": 0,
           "languages": {
@@ -4431,6 +4498,7 @@
         },
         {
           "name": "babel-handbook",
+          "isFork": true,
           "stargazerCount": 14,
           "forkCount": 8,
           "languages": {
@@ -4439,6 +4507,7 @@
         },
         {
           "name": "hooks-perf-issues",
+          "isFork": false,
           "stargazerCount": 14,
           "forkCount": 9,
           "languages": {
@@ -4462,6 +4531,7 @@
         },
         {
           "name": "reactjs.org",
+          "isFork": true,
           "stargazerCount": 14,
           "forkCount": 4,
           "languages": {
@@ -4492,6 +4562,7 @@
         },
         {
           "name": "next-react-server-components",
+          "isFork": true,
           "stargazerCount": 13,
           "forkCount": 1,
           "languages": {
@@ -4522,6 +4593,7 @@
         },
         {
           "name": "react-window",
+          "isFork": true,
           "stargazerCount": 13,
           "forkCount": 3,
           "languages": {
@@ -4552,6 +4624,7 @@
         },
         {
           "name": "react-music",
+          "isFork": true,
           "stargazerCount": 13,
           "forkCount": 5,
           "languages": {
@@ -4582,6 +4655,7 @@
         },
         {
           "name": "javascript",
+          "isFork": true,
           "stargazerCount": 13,
           "forkCount": 7,
           "languages": {
@@ -4598,6 +4672,7 @@
         },
         {
           "name": "redux-friendlist-demo",
+          "isFork": true,
           "stargazerCount": 13,
           "forkCount": 2,
           "languages": {
@@ -4621,6 +4696,7 @@
         },
         {
           "name": "social-app",
+          "isFork": true,
           "stargazerCount": 12,
           "forkCount": 4,
           "languages": {
@@ -4700,6 +4776,7 @@
         },
         {
           "name": "formatjs",
+          "isFork": true,
           "stargazerCount": 12,
           "forkCount": 1,
           "languages": {
@@ -4772,6 +4849,7 @@
         },
         {
           "name": "react-native-website",
+          "isFork": true,
           "stargazerCount": 11,
           "forkCount": 3,
           "languages": {
@@ -4795,6 +4873,7 @@
         },
         {
           "name": "react-aux",
+          "isFork": true,
           "stargazerCount": 11,
           "forkCount": 0,
           "languages": {
@@ -4811,6 +4890,7 @@
         },
         {
           "name": "DefinitelyTyped",
+          "isFork": true,
           "stargazerCount": 10,
           "forkCount": 0,
           "languages": {
@@ -4841,6 +4921,7 @@
         },
         {
           "name": "reactopt",
+          "isFork": true,
           "stargazerCount": 10,
           "forkCount": 0,
           "languages": {
@@ -4857,6 +4938,7 @@
         },
         {
           "name": "react-howto",
+          "isFork": true,
           "stargazerCount": 10,
           "forkCount": 6,
           "languages": {
@@ -4865,6 +4947,7 @@
         },
         {
           "name": "simplest-redux-example",
+          "isFork": true,
           "stargazerCount": 10,
           "forkCount": 6,
           "languages": {
@@ -4888,6 +4971,7 @@
         },
         {
           "name": "atproto",
+          "isFork": true,
           "stargazerCount": 9,
           "forkCount": 1,
           "languages": {
@@ -4953,6 +5037,7 @@
         },
         {
           "name": "test.react.dev",
+          "isFork": false,
           "stargazerCount": 9,
           "forkCount": 0,
           "languages": {
@@ -4961,6 +5046,7 @@
         },
         {
           "name": "eslint",
+          "isFork": true,
           "stargazerCount": 9,
           "forkCount": 2,
           "languages": {
@@ -4991,6 +5077,7 @@
         },
         {
           "name": "testcomp",
+          "isFork": false,
           "stargazerCount": 9,
           "forkCount": 1,
           "languages": {
@@ -5014,6 +5101,7 @@
         },
         {
           "name": "react-toolbox",
+          "isFork": true,
           "stargazerCount": 9,
           "forkCount": 3,
           "languages": {
@@ -5044,6 +5132,7 @@
         },
         {
           "name": "react-devtools",
+          "isFork": true,
           "stargazerCount": 9,
           "forkCount": 4,
           "languages": {
@@ -5081,6 +5170,7 @@
         },
         {
           "name": "redux-search",
+          "isFork": true,
           "stargazerCount": 9,
           "forkCount": 1,
           "languages": {
@@ -5111,6 +5201,7 @@
         },
         {
           "name": "react-redux-starter-kit",
+          "isFork": true,
           "stargazerCount": 9,
           "forkCount": 4,
           "languages": {
@@ -5141,6 +5232,7 @@
         },
         {
           "name": "babel.github.io",
+          "isFork": true,
           "stargazerCount": 9,
           "forkCount": 1,
           "languages": {
@@ -5178,6 +5270,7 @@
         },
         {
           "name": "react-native-reanimated",
+          "isFork": true,
           "stargazerCount": 8,
           "forkCount": 0,
           "languages": {
@@ -5257,6 +5350,7 @@
         },
         {
           "name": "metro",
+          "isFork": true,
           "stargazerCount": 8,
           "forkCount": 2,
           "languages": {
@@ -5294,6 +5388,7 @@
         },
         {
           "name": "prepack",
+          "isFork": true,
           "stargazerCount": 8,
           "forkCount": 1,
           "languages": {
@@ -5331,6 +5426,7 @@
         },
         {
           "name": "jest",
+          "isFork": true,
           "stargazerCount": 8,
           "forkCount": 4,
           "languages": {
@@ -5368,6 +5464,7 @@
         },
         {
           "name": "flow",
+          "isFork": true,
           "stargazerCount": 8,
           "forkCount": 4,
           "languages": {
@@ -5447,6 +5544,7 @@
         },
         {
           "name": "myapp",
+          "isFork": false,
           "stargazerCount": 8,
           "forkCount": 2,
           "languages": {
@@ -5477,6 +5575,7 @@
         },
         {
           "name": "feathers-docs",
+          "isFork": true,
           "stargazerCount": 8,
           "forkCount": 2,
           "languages": {
@@ -5493,6 +5592,7 @@
         },
         {
           "name": "redux-immutable",
+          "isFork": true,
           "stargazerCount": 8,
           "forkCount": 1,
           "languages": {
