@@ -25,7 +25,7 @@ function Tile({
   return (
     <Pop
       delay={delay}
-      className={`glass min-w-0 rounded-2xl px-4 py-3 ${wide ? "col-span-2" : ""}`}
+      className={`glass min-w-0 rounded-2xl px-4 py-3 [@media(max-height:700px)]:py-2 ${wide ? "col-span-2" : ""}`}
     >
       <p className="flex items-center gap-1.5 font-mono text-[0.7rem] tracking-widest text-paper/70 uppercase">
         {dot && <span className="size-2 rounded-full" style={{ background: dot }} />}
@@ -64,7 +64,7 @@ export function SummarySlide({ w, footer }: { w: Wrapped; footer?: ReactNode }) 
       <div className="grid grid-cols-2 gap-2.5">
         <Pop
           delay={0.05}
-          className={`col-span-2 flex items-center gap-3 rounded-2xl px-4 py-3 text-ink ${ACCENTS[rarity.accent].bg}`}
+          className={`col-span-2 flex items-center gap-3 rounded-2xl px-4 py-3 text-ink [@media(max-height:700px)]:py-2 ${ACCENTS[rarity.accent].bg}`}
         >
           <span aria-hidden className="text-3xl">
             {w.persona.emoji}

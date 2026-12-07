@@ -1,4 +1,6 @@
 import type { Wrapped } from "@/lib/stats";
+import { shareCardData, shareText } from "@/lib/share";
+import { ShareButton } from "../ShareButton";
 import type { StorySlide } from "../StoryShell";
 import { BusiestSlide } from "./BusiestSlide";
 import { IntroSlide } from "./IntroSlide";
@@ -37,6 +39,17 @@ export function buildSlides(w: Wrapped): StorySlide[] {
       durationMs: 9_000,
       content: <PersonaSlide w={w} />,
     },
-    { id: "summary", label: "Your year, summarised", content: <SummarySlide w={w} /> },
+    {
+      id: "summary",
+      label: "Your year, summarised",
+      content: (
+        <SummarySlide
+          w={w}
+          footer={
+            <ShareButton login={w.profile.login} year={w.year} text={shareText(shareCardData(w))} />
+          }
+        />
+      ),
+    },
   ];
 }

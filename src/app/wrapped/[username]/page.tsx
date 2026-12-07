@@ -5,6 +5,7 @@ import { ErrorState } from "@/components/ErrorState";
 import { StoryShell } from "@/components/StoryShell";
 import { buildSlides } from "@/components/slides";
 import { clientIp } from "@/lib/rateLimit";
+import { ogImagePath, SHARE_SIZES } from "@/lib/share";
 import { getWrapped } from "@/lib/wrapped";
 
 function yearParam(value: string | string[] | undefined): string | undefined {
@@ -17,9 +18,18 @@ export async function generateMetadata({
 }: PageProps<"/wrapped/[username]">): Promise<Metadata> {
   const { username } = await params;
   const year = yearParam((await searchParams).year) ?? String(new Date().getUTCFullYear());
+  const title = `@${username}'s ${year} GitHub Wrapped`;
+  const description = `${username}'s year in code: contributions, streaks, languages and their developer persona.`;
+  const image = {
+    url: ogImagePath(username, Number(year) || new Date().getUTCFullYear()),
+    ...SHARE_SIZES.landscape,
+    alt: `${title}: headline stats and persona card`,
+  };
   return {
-    title: `@${username}'s ${year} GitHub Wrapped`,
-    description: `${username}'s year in code: contributions, streaks, languages and their developer persona.`,
+    title,
+    description,
+    openGraph: { title, description, type: "website", images: [image] },
+    twitter: { card: "summary_large_image", title, description, images: [image] },
   };
 }
 
