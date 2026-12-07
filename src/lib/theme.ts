@@ -1,3 +1,5 @@
+import type { Rarity } from "./stats";
+
 /**
  * One accent per slide. Class names are spelled out so Tailwind can see them.
  * All accents pass WCAG AA on the ink background and with ink text on top.
@@ -21,3 +23,11 @@ export function meshBackground(accent: Accent): string {
     `radial-gradient(ellipse 50% 40% at 85% 25%, ${hex}14, transparent 70%)`,
   ].join(", ");
 }
+
+export const RARITY: Record<Rarity, { label: string; accent: Accent; stars: number }> = {
+  common: { label: "Common", accent: "pink", stars: 1 },
+  uncommon: { label: "Uncommon", accent: "acid", stars: 2 },
+  rare: { label: "Rare", accent: "cyan", stars: 3 },
+  epic: { label: "Epic", accent: "purple", stars: 4 },
+  legendary: { label: "Legendary", accent: "orange", stars: 5 },
+};
