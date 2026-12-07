@@ -21,6 +21,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
   title: "GitHub Wrapped",
   description: "Your year in code, wrapped. Type a GitHub username and get your story.",
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = {

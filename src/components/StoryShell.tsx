@@ -2,6 +2,7 @@
 
 import { AnimatePresence, MotionConfig, motion } from "framer-motion";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, type PointerEvent, type ReactNode } from "react";
 
 export interface StorySlide {
@@ -22,6 +23,13 @@ const slideVariants = {
   exit: (dir: number) => ({ x: dir * -80, opacity: 0, scale: 0.98 }),
 };
 
+/** Text fields keep every key; buttons and links keep only their activation keys. */
+function ownsKey(target: EventTarget | null, key: string): boolean {
+  if (!(target instanceof Element)) return false;
+  if (target.closest("input, select, textarea, [contenteditable]")) return true;
+  return (key === " " || key === "Enter") && target.closest("a, button") !== null;
+}
+
 /** Elements inside a slide that should not trigger navigation. */
 function isInteractive(target: EventTarget | null): boolean {
   return (
@@ -36,6 +44,7 @@ export function StoryShell({
   slides: StorySlide[];
   closeHref?: string;
 }) {
+  const router = useRouter();
   const [index, setIndex] = useState(0);
   const [direction, setDirection] = useState(1);
   const [userPaused, setUserPaused] = useState(false);
@@ -84,13 +93,16 @@ export function StoryShell({
     return () => cancelAnimationFrame(raf);
   });
 
-  // Keyboard: arrows / space to navigate, P or K to pause.
+  // Keyboard: arrows / space to navigate, P or K to pause, Escape to close.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.metaKey || e.ctrlKey || e.altKey || isInteractive(e.target)) return;
+      if (e.metaKey || e.ctrlKey || e.altKey || ownsKey(e.target, e.key)) return;
       if (["ArrowRight", "ArrowDown", "PageDown", " "].includes(e.key)) goTo(index + 1);
       else if (["ArrowLeft", "ArrowUp", "PageUp"].includes(e.key)) goTo(index - 1);
+      else if (e.key === "Home") goTo(0);
+      else if (e.key === "End") goTo(lastIndex);
       else if (e.key === "p" || e.key === "k") setUserPaused((p) => !p);
+      else if (e.key === "Escape") router.push(closeHref);
       else return;
       e.preventDefault();
     };
@@ -151,6 +163,7 @@ export function StoryShell({
           role="region"
           aria-roledescription="carousel"
           aria-label="Your GitHub Wrapped story"
+          aria-describedby="story-help"
           className="relative h-full w-full overflow-hidden bg-ink [-webkit-touch-callout:none] select-none sm:aspect-[9/16] sm:h-full sm:max-h-[900px] sm:w-auto sm:rounded-[var(--radius-card)] sm:shadow-2xl sm:ring-1 sm:ring-white/10"
         >
           {/* Progress bar */}
@@ -221,6 +234,10 @@ export function StoryShell({
               paused
             </div>
           )}
+          <p id="story-help" className="sr-only">
+            Use the arrow keys or tap the sides to move between slides. Press P to pause and Escape
+            to close.
+          </p>
           <p className="sr-only" aria-live="polite">
             {`Slide ${index + 1} of ${slides.length}: ${slide.label}${userPaused ? " (paused)" : ""}`}
           </p>

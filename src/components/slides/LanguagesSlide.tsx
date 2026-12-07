@@ -27,18 +27,21 @@ export function LanguagesSlide({ w }: { w: Wrapped }) {
       ) : (
         <ol className="flex flex-col gap-4">
           {top3.map((lang, i) => (
-            <Pop key={lang.name} delay={0.1 + i * 0.12}>
-              <li className="flex items-baseline gap-4">
-                <span className="w-8 font-mono text-2xl font-bold text-cyan">{i + 1}</span>
-                <span className="min-w-0 flex-1">
-                  <span
-                    className={`block font-display leading-none font-extrabold ${i === 0 ? "text-[clamp(2.25rem,11vw,3rem)] [overflow-wrap:anywhere]" : "truncate text-3xl"}`}
-                  >
-                    {lang.name}
-                  </span>
+            <Pop
+              as="li"
+              key={lang.name}
+              delay={0.1 + i * 0.12}
+              className="flex items-baseline gap-4"
+            >
+              <span className="w-8 font-mono text-2xl font-bold text-cyan">{i + 1}</span>
+              <span className="min-w-0 flex-1">
+                <span
+                  className={`block font-display leading-none font-extrabold ${i === 0 ? "text-[clamp(2.25rem,11vw,3rem)] [overflow-wrap:anywhere]" : "truncate text-3xl"}`}
+                >
+                  {lang.name}
                 </span>
-                <span className="font-mono text-lg text-paper/80">{percent(lang.share)}</span>
-              </li>
+              </span>
+              <span className="font-mono text-lg text-paper/80">{percent(lang.share)}</span>
             </Pop>
           ))}
         </ol>

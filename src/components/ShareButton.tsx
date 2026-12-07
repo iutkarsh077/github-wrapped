@@ -98,7 +98,7 @@ export function ShareButton({ login, year, text }: { login: string; year: number
         type="button"
         onClick={download}
         disabled={busy}
-        aria-label="Download share image"
+        aria-label="Save image"
         className={secondary}
       >
         <span aria-hidden className="text-base leading-none">
